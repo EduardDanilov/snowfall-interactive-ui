@@ -1,0 +1,53 @@
+{
+    "name": "snowfall-interactive-ui",
+    "version": "1.0.0",
+    "description": "High-performance interactive HTML5 Canvas snowfall UI engine for React, Vue, Next.js, Nuxt, and Angular",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./types/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./types/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.cjs"
+        }
+    },
+    "files": [
+        "dist",
+        "types",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "esbuild src/index.js --bundle --format=esm --minify --outfile=dist/index.js && esbuild src/index.js --bundle --format=cjs --minify --outfile=dist/index.cjs",
+        "prepublishOnly": "npm run build"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/EduardDanilov/snowfall-interactive-ui"
+    },
+    "homepage": "https://github.com/EduardDanilov/snowfall-interactive-ui",
+    "bugs": {
+        "url": "https://github.com/EduardDanilov/snowfall-interactive-ui"
+    },
+    "keywords": [
+        "snowfall",
+        "snow",
+        "canvas",
+        "plow",
+        "snowbank",
+        "interactive",
+        "ui",
+        "react",
+        "vue",
+        "nextjs",
+        "nuxt",
+        "angular",
+        "svelte",
+        "animation"
+    ],
+    "author": "Eduard Danilov",
+    "license": "MIT",
+    "devDependencies": {
+        "esbuild": "^0.24.0"
+    }
+}
