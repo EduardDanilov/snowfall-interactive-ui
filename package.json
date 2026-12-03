@@ -1,6 +1,6 @@
 {
     "name": "snowfall-interactive-ui",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "High-performance interactive HTML5 Canvas snowfall UI engine for React, Vue, Next.js, Nuxt, and Angular",
     "main": "./dist/index.cjs",
     "module": "./dist/index.js",
