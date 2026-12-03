@@ -4,7 +4,7 @@ A lightweight, zero-dependency, high-performance interactive HTML5 `<canvas>` sn
 
 Snowflakes naturally accumulate into smooth snowbanks on top of specified DOM elements, can be cleared away by an automated snowplow sleigh, or shoveled off manually using your mouse cursor.
 
-🔗 **[Live Demo](https://github.io)**
+🔗 **[Live Demo](https://eduarddanilov.github.io/snowfall/index.html)**
 
 ---
 
